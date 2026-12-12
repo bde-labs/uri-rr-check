@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uri-rr-check"
+version = "0.1.0"
+description = "Reports whether one saved DNS URI line has a legal priority, weight, and quoted target."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["uri", "dns", "rfc7553", "priority", "weight", "target", "validator", "cli"]
+
+[project.scripts]
+uri-rr-check = "uri_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/uri-rr-check"
+Repository = "https://github.com/bde-labs/uri-rr-check"
+Issues = "https://github.com/bde-labs/uri-rr-check/issues"
+
+[tool.setuptools]
+packages = ["uri_rr_check"]
